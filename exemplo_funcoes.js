@@ -1,0 +1,15 @@
+// 1. Funcition Expression - Valor Base
+const calcularValorBase = function(horas, precoHora) {
+    return horas * precoHora;
+}
+// 2. Arrow Funtion - Adicionar Taxa Fixa
+const adicionarTaxa = (valor) => valor + 2.00;
+// 3. Function Declaration - Exibir Recibo
+function emitirRecibo(totalFinal) {
+    console.log("--- ESTACIONAMENTO ---")
+    console.log("Total a pagar: R$ " + totalFinal.toFixed(2))
+}
+// 4. Execução
+let valorBruto = calcularValorBase(3, 010);
+let valorComTaxa = adicionarTaxa(valorBruto);
+emitirRecibo(valorComTaxa);
